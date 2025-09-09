@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <style>
+    .st0{fill:#F8F9FA;}
+    .st1{fill:#4A6CF7;}
+    .st2{fill:#6C757D;}
+    .st3{fill:#333333;}
+  </style>
+  <rect class="st0" width="500" height="500"/>
+  <path class="st1" d="M100,100 h300 v200 h-300 z" />
+  <circle class="st3" cx="250" cy="200" r="50" />
+  <rect class="st2" x="150" y="320" width="200" height="30" rx="5" ry="5"/>
+  <rect class="st2" x="120" y="370" width="260" height="20" rx="5" ry="5"/>
+  <rect class="st2" x="120" y="400" width="180" height="20" rx="5" ry="5"/>
+</svg>
